@@ -34,7 +34,7 @@ Uses a Common Table Expression (`WITH`) to compare average points, rebounds, and
 ### 4. Team Rebounding Leaders (`04_top_rebounder_by_team.sql`)
 Applies `RANK() OVER (PARTITION BY team_name ORDER BY SUM(rebounds) DESC)` to isolate each franchise's top rebounding contributor.
 
-![Query 4 Output](query4%20output.png)
+![Query 4 Output](query4_output.png.png)
 
 ---
 
